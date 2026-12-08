@@ -160,3 +160,5 @@ The configuration screen tells the state of the fireplace, each turn off kept or
 read), a turn off let go or not kept for a 5th fireplace (until that fireplace has one kept again or the
 configuration is saved), a key refused or missing, a module unreachable (next try), a pause asked by the
 module.
+
+IntelliFire and its logo are trademarks of Hearth & Home Technologies Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Hearth & Home Technologies Inc.

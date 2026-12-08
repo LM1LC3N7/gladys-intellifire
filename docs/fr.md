@@ -173,3 +173,5 @@ numéro de série de son foyer, 4 caractères, quand il y en a plusieurs, ou qua
 lu), une extinction levée ou non gardée pour un 5e foyer (jusqu'à ce que ce foyer en ait de nouveau une
 gardée ou que la configuration soit enregistrée), une clé refusée ou absente, un module injoignable
 (prochain essai), une pause demandée par le module.
+
+IntelliFire et son logo sont des marques de Hearth & Home Technologies Inc. Cette intégration est non officielle, sans lien avec Hearth & Home Technologies Inc. ni approuvée par Hearth & Home Technologies Inc.

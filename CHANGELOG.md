@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice for IntelliFire (no logo: the terms of use of Hearth & Home Technologies require written permission to use its marks)
+
 ## [0.1.2] - 2026-12-03
 
 ### Security

@@ -49,3 +49,5 @@ SOFTWARE.
 
 `test/kit/` (tests only, not in the image) is copied from gladys-testkit
 (Apache-2.0, same author as this integration).
+
+IntelliFire and its logo are trademarks of Hearth & Home Technologies Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Hearth & Home Technologies Inc.

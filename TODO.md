@@ -134,3 +134,4 @@ Handoff document: what is done, what was decided, what comes next.
 - Whether the end of the timer stops the thermostat mode (Gladys turns it off after the session anyway).
 - The status the module answers to a wrong key (403 as for an old challenge?).
 - The cookies and status of `/a/login` on iftapi.net today (204 + `user`, `auth_cookie`).
+- 2026-12-08 — Logo: forbidden; https://hearthnhome.com/pages/hearth-home-technologies-website-terms-of-use (marks must not be used without prior written permission; no brand kit or press page found); holder read in the same page: Hearth & Home Technologies Inc. (IntelliFire itself is not named there, it is the company's product name); trademark notice added.

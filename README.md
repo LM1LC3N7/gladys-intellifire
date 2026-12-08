@@ -24,3 +24,5 @@ npm run format:check
 ```
 
 Apache-2.0.
+
+IntelliFire and its logo are trademarks of Hearth & Home Technologies Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Hearth & Home Technologies Inc.
